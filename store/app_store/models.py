@@ -1,9 +1,9 @@
 from django.db import models
 
 class Customer(models.Model):
-    name = models.CharField(max_length=100)
+    full_name = models.CharField(max_length=100) # React must send "name"
     email = models.CharField(max_length=100)
-    phone = models.IntegerField()
+    phone = models.CharField(max_length=20)
 
 class Product(models.Model):
     product_name = models.CharField(max_length=100)
